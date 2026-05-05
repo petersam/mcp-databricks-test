@@ -1,0 +1,9 @@
+.env
+.mcp.json
+.databricks-resources.json
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ai-dev-kit/
+.claude/
